@@ -363,6 +363,8 @@ input:-webkit-autofill,input:-webkit-autofill:hover,input:-webkit-autofill:focus
 @media(min-width:1051px) and (max-height:800px){
   body:has(#page-timer.active),.app:has(#page-timer.active),.main:has(#page-timer.active){height:auto;min-height:100vh;overflow:visible}
   .page.active#page-timer .scramble-wrap .cube-view{width:96px;height:96px}
+  .page.active#page-timer .timer-card,.page.active#page-timer .timer-side{min-height:max(500px,calc(100vh - 96px))}
+  .page.active#page-timer .clock-zone{min-height:170px!important}
 }
 @media(max-width:720px){
   .page.active#page-timer .scramble-wrap{gap:12px;margin-top:12px;padding:4px 0 14px}
