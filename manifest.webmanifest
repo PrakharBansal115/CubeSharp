@@ -1,5 +1,5 @@
 {
-  "name": "CubeSharp — speedcubing timer",
+  "name": "CubeSharp",
   "short_name": "CubeSharp",
   "description": "Speedcubing timer with inspection, averages, splits, analytics and an OLL/PLL trainer.",
   "start_url": "./",
