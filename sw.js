@@ -1,8 +1,8 @@
 // CubeSharp service worker: the app works offline after the first visit.
 // Pages: network first (so updates show up right away), cached copy when offline.
 // Libraries and fonts from CDNs: served from cache, refreshed in the background.
-const CACHE = 'cubesharp-v3';
-const CORE = ['./', 'index.html', 'manifest.webmanifest', 'icon.svg', 'icon-192.png', 'icon-512.png'];
+const CACHE = 'cubesharp-v4';
+const CORE = ['./', 'index.html', 'manifest.webmanifest', 'icon.svg', 'icon-192.png', 'icon-512.png', 'cube-model.js', 'cube-tracker.js', 'camera.js', 'replay.js'];
 const CDN = ['cdn.cubing.net', 'fonts.googleapis.com', 'fonts.gstatic.com', 'esm.sh'];
 
 self.addEventListener('install', e => {
